@@ -355,6 +355,31 @@ if(e.isIntersecting){e.target.classList.add("visible");obs.unobserve(e.target);}
 },{threshold:.12});
 cards.forEach(c=>obs.observe(c));
 }
+  
+function updateLoveCounter(){
+  const start = new Date(2025, 11, 22, 0, 0, 0);
+  const now = new Date();
+
+  let diff = Math.max(0, now.getTime() - start.getTime());
+
+  const days = Math.floor(diff / 86400000);
+  diff %= 86400000;
+
+  const hours = Math.floor(diff / 3600000);
+  diff %= 3600000;
+
+  const minutes = Math.floor(diff / 60000);
+  const seconds = Math.floor((diff % 60000) / 1000);
+
+  document.getElementById("countDays").textContent = days;
+  document.getElementById("countHours").textContent = String(hours).padStart(2,"0");
+  document.getElementById("countMinutes").textContent = String(minutes).padStart(2,"0");
+  document.getElementById("countSeconds").textContent = String(seconds).padStart(2,"0");
+}
+
+updateLoveCounter();
+setInterval(updateLoveCounter, 1000);
+
 </script>
 </body>
 </html>
