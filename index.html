@@ -144,6 +144,60 @@ footer{text-align:center;color:#7797b9;margin-top:34px;font-size:13px}
 .ambient,.ambient::before,.ambient::after,.photo-card.visible img,.playing{animation:none!important}
 .photo-card{transition:none}
 }
+  
+/* BİRLİKTE GEÇEN ZAMAN SAYACI */
+.counter-box{
+margin-top:24px;
+padding:26px 18px;
+border-radius:22px;
+background:linear-gradient(145deg,#f8fbff,#e5f1ff);
+border:1px solid #d5e7fa;
+text-align:center;
+box-shadow:0 10px 30px #244f8d14;
+}
+.counter-title{
+color:#173c72;
+font-size:25px;
+font-weight:normal;
+margin:0 0 8px;
+}
+.counter-subtitle{
+color:#7292b7;
+font-size:14px;
+margin:0 0 20px;
+}
+.counter-grid{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:9px;
+max-width:520px;
+margin:auto;
+}
+.counter-unit{
+background:#fff;
+border:1px solid #e1edfa;
+border-radius:15px;
+padding:13px 5px;
+}
+.counter-number{
+display:block;
+color:#244f8d;
+font:bold clamp(23px,6vw,34px) Arial,sans-serif;
+font-variant-numeric:tabular-nums;
+}
+.counter-label{
+display:block;
+color:#7896b8;
+font:12px Arial,sans-serif;
+margin-top:6px;
+}
+.counter-note{
+color:#6084ad;
+font-style:italic;
+margin:18px 0 0;
+line-height:1.6;
+}
+
 </style>
 </head>
 <body>
